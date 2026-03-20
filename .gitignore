@@ -1,0 +1,97 @@
+############################
+# ARCHIVOS DE BASE DE DATOS
+############################
+*.sql
+*.sqlite
+*.sqlite3
+*.db
+*.bak
+*.backup
+*.dump
+
+# Carpeta típica donde se guardan dumps
+/database/
+/db/
+*/backup/
+*/backups/
+
+############################
+# PHP
+############################
+# Archivos sensibles
+.env
+.env.*
+*.ini
+*.config.php
+config.php
+settings.php
+
+# Composer
+/vendor/
+composer.lock
+
+############################
+# NODE / JS (si usas herramientas)
+############################
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-lock.yaml
+
+############################
+# CSS / PREPROCESADORES
+############################
+# Sass / Less
+.sass-cache/
+*.css.map
+*.scssc
+*.sassc
+
+############################
+# SISTEMAS OPERATIVOS
+############################
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+############################
+# EDITORES
+############################
+# VSCode
+.vscode/
+*.code-workspace
+
+# Sublime
+*.sublime-project
+*.sublime-workspace
+
+# JetBrains (PhpStorm, WebStorm…)
+.idea/
+
+############################
+# LOGS
+############################
+*.log
+logs/
+log/
+
+############################
+# ARCHIVOS TEMPORALES
+############################
+*.tmp
+*.temp
+*.swp
+*.swo
+.cache/
+dist/
+build/
